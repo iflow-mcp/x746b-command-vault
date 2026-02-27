@@ -1,5 +1,5 @@
 [project]
-name = "command-vault-mcp"
+name = "iflow-mcp_x746b-command-vault"
 version = "0.7.0"
 description = "Search and retrieve security commands, exploit scripts, and methodology from your pentest writeups and shell history. CLI + MCP server for AI assistants."
 readme = "README.md"
@@ -10,7 +10,7 @@ dependencies = [
 ]
 
 [project.scripts]
-command-vault = "command_vault.server:main"
+iflow-mcp_x746b-command-vault = "command_vault.server:main"
 vault = "command_vault.cli:main"
 
 [build-system]
